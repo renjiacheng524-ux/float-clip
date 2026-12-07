@@ -1,0 +1,57 @@
+{
+  "name": "float-clip",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "renjiacheng524-ux",
+  "description": "FloatClip（灵动匣）— Windows 灵动胶囊超级剪贴板、即时文本处理与离线截图 OCR 工作台",
+  "homepage": "https://github.com/renjiacheng524-ux/float-clip#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/renjiacheng524-ux/float-clip.git"
+  },
+  "bugs": {
+    "url": "https://github.com/renjiacheng524-ux/float-clip/issues"
+  },
+  "keywords": [
+    "windows",
+    "clipboard-manager",
+    "ocr",
+    "winrt",
+    "pywebview",
+    "webview2",
+    "react",
+    "typescript",
+    "tailwindcss",
+    "dynamic-island",
+    "productivity"
+  ],
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --port 5178",
+    "build": "vite build",
+    "electron": "electron .",
+    "start": "concurrently -k \"npm:dev\" \"wait-on http://localhost:5178 && electron . --dev\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "framer-motion": "^12.4.10",
+    "lucide-react": "^0.475.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/node": "^22.13.5",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^35.0.0",
+    "tailwindcss": "^4.0.9",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "wait-on": "^8.0.2"
+  }
+}
